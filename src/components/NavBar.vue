@@ -138,7 +138,7 @@ onMounted(() => {
   color: var(--color-text);
 }
 
-@media (max-width: 640px) {
+@media (max-width: 800px) {
   .mobile-toggle {
     display: block;
   }

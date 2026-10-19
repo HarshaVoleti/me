@@ -1,8 +1,28 @@
 export const experience = [
   {
+    company: "Clinisys",
+    role: "Software Engineer II",
+    duration: "Sept 2026 – Present",
+    start: "2026-09-02",
+    description:
+      "Software engineer on a product team building laboratory and healthcare software, working in an Agile, multi-disciplinary setting where correctness and reliability matter.",
+    bullets: [
+      "Build and maintain features in an ASP.NET MVC and React web application backed by Oracle, writing PL/SQL for data access and business logic",
+      "Develop data-heavy UI with Kendo components and produce reports using Telerik Reporting",
+      "Work on document scanning workflows, integrating physical scanners through TWAIN",
+      "Plan, track, and ship work using Azure DevOps (Repos, Pipelines, Boards)",
+    ],
+    technologies: [
+      "ASP.NET MVC", "React", "Oracle", "PL/SQL", "Kendo UI",
+      "Telerik Reporting", "TWAIN", "Azure DevOps",
+    ],
+  }, 
+  {
     company: "DeltaX",
     role: "Software Engineer",
     duration: "Feb 2024 – June 2026",
+    start: "2024-02-07",
+    end: "2026-06-12",
     description:
       "Full-stack engineer at an ad-tech startup. Built across backend (.NET Core, SQL Server), mobile (Flutter, Riverpod), and infra (Docker, Kubernetes, Jenkins) — owning features from architecture through production support.",
     bullets: [
@@ -20,8 +40,10 @@ export const experience = [
   },
   {
     company: "Bewingz",
-    role: "Mobile Intern",
+    role: "Software Engineer",
     duration: "Feb 2023 – Feb 2024",
+    start: "2023-02-05",
+    end: "2024-02-05",
     description:
       "Solo-built a mobile companion app for real-time e-bike monitoring and maintenance scheduling at an e-vehicle startup.",
     bullets: [
